@@ -1,0 +1,18 @@
+{
+  "_how_to_use": "Set a lever to true once a leader or team has committed to it. The card then says 'Has a champion' instead of 'Open'. Names are never shown. Rebuild with: python3 scripts/pace_build.py && python3 scripts/offline.py",
+  "crime": false,
+  "rec": false,
+  "foreign": false,
+  "ineq": false,
+  "univ": false,
+  "pop_growth": false,
+  "housing": false,
+  "emp_growth": false,
+  "emis": false,
+  "inc_pc": false,
+  "hq": false,
+  "econ_div": false,
+  "gdp_pc": false,
+  "gdp_growth": false,
+  "gdp_size": false
+}
